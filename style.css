@@ -1,0 +1,95 @@
+/* Genel Sayfa Arka Planı ve Yazı Tipi */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #2c3e50;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Ana Başlık */
+h1 {
+    color: #002147 !important;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* Alt Başlıklar */
+h2 {
+    color: #1a5276;
+    border-bottom: 2px solid #d6eaf8;
+    padding-bottom: 6px;
+    margin-top: 25px;
+}
+
+h3 {
+    color: #2874a6;
+    margin-top: 20px;
+}
+
+/* Üst Menü Linklerini Butona Dönüştürme */
+center a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1a5276;
+    padding: 8px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+center a:hover {
+    background-color: #2e86c1;
+}
+
+/* Sayfa İçi Linkler */
+a {
+    color: #1a5276;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #2e86c1;
+}
+
+/* Listeler ve Maddeler */
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Çizgi */
+hr {
+    border: 0;
+    height: 1px;
+    background: #d6eaf8;
+    margin: 20px 0;
+}
+
+/* Öne Çıkan Aksiyon Butonu */
+.basla-btn {
+    display: inline-block;
+    background-color: #28a745;
+    color: #ffffff !important;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none !important;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.basla-btn:hover {
+    background-color: #218838;
+}
